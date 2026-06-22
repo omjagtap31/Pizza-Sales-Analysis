@@ -63,3 +63,5 @@ Pizza_Sales_Analysis/
 
 This project demonstrates how SQL can be used to analyze real-world sales data and generate useful business insights.
 It highlights customer behavior, product performance, and sales trends.
+<img width="1547" height="854" alt="Pizza Dashboard" src="https://github.com/user-attachments/assets/eb06f8ab-0b36-4576-a83c-cdda8007f26f" />
+
